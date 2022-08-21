@@ -1,6 +1,6 @@
 ---
 name: attack-surface-detector-zap
-description:
+description: The Attack Surface Detector uses static code analyses to identify web app endpoints by parsing routes and identifying parameters
 url: https://github.com/secdec/attack-surface-detector-zap
 category: tool-addon
 type: Recon
@@ -10,4 +10,5 @@ platform:
 - windows
 - zap
 lang: Java
-tags: []
+tags: 
+- endpoint
