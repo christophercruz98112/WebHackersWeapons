@@ -1,10 +1,9 @@
 ---
 name: Ronin
-description: Ronin is a free and Open Source Ruby toolkit for security research and
-  development.
-url: https://github.com/ronin-rb/ronin
+description: Free and Open Source Ruby Toolkit for Security Research and Development
+url: https://ronin-rb.dev
 category: tool
-type: Utils
+type: Army-knife
 platform: [linux, macos, windows]
 lang: Ruby
-tags: [payload, http, pentest]
+tags: [pentest, crawl, recon, exploit]
